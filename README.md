@@ -1,0 +1,2 @@
+# Akrunio
+Static hotel discovery and affiliate website. This site does not take bookings or payments. Destination guides are starter drafts, not researched hotel rankings. Add researched hotel recommendations and approved affiliate tracking links before attempting to earn commissions. Complete privacy and contact information before collecting data.
