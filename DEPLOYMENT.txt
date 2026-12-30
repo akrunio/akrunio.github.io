@@ -1,0 +1,1 @@
+Akrunio static site deployment is managed by .github/workflows/deploy.yml using GitHub Pages. This file exists to trigger a fresh deployment after Pages enablement.
